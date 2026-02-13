@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="0" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="1" time="60.68">
+    <testcase classname="Modify Assessment Areas and Comments" name="Cancelling an edit assessment and comments" time="57.979">
+        <system-out><![CDATA[Given I open the Baxter website.............................................passed
+And I try to login with "login_baxter" credentials..........................passed
+And I login successful......................................................passed
+When I select the patient "Foianini, Pasquale - 00250"......................passed
+And I open Physical Assessment module.......................................passed
+When I check the module Physical Assessment appear correctly................passed
+And I click in Assessment area and comments.................................passed
+And I click button three points Assessment Area.............................passed
+Then I click button option "Edit"...........................................passed
+And I insert data into input date: "01/16/2026".............................passed
+And I insert data into observations Assessment area "Assessment Modified"...passed
+When I click button arrow up................................................passed
+And I click button three points Assessment Area.............................passed
+Then I click button option "Cancel".........................................passed
+]]></system-out>
+    </testcase>
+</testsuite>
